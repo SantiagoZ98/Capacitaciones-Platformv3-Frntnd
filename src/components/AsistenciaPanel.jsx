@@ -239,41 +239,18 @@ export default function AsistenciaPanel({ asistenciaUrl = '/api/inscripciones/as
     // ── Fila 0: título ─────────────────────────────────────────
     const tituloH = 25;
 
+// Solo el título, centrado en el ancho disponible
+doc.setFontSize(10);
+doc.setTextColor(0, 0, 0);
+doc.setFont('helvetica', 'bold');
+doc.text(
+  'REGISTRO DE ASISTENCIA Y PARTICIPACIÓN',
+  mL + useW / 2,          // centrado horizontal real
+  y + tituloH / 2,        // centrado vertical dentro de la franja
+  { align: 'center', baseline: 'middle' }
+);
 
-    // Fondo del Título
-    doc.setFillColor(...FONDO_PRINCIPAL);
-    doc.rect(mL, y, useW, tituloH, 'F');
-    doc.setDrawColor(...BORDE);
-    doc.setLineWidth(0.3);
-    doc.rect(mL, y, useW, tituloH, 'S');
-
-    // Imagen de la izquierda
-    const fotoX = mL + 5;
-    const fotoY = y + 5;
-    const ancho = 60
-    const alto = 55
-
-    if (logoDataUrl) {
-      doc.addImage(logoDataUrl, 'PNG', fotoX, fotoY-17, ancho, alto);
-    }
-
-    const tituloX = fotoX + ancho + 15;
-    const tituloW = useW - ancho - 80;
-    const tituloY = y ;
-    const tituloAlto = alto;
-
-    doc.setDrawColor(...BORDE);
-    doc.setLineWidth(0.3);
-    // Línea izquierda
-    doc.line(tituloX -10 , tituloY , tituloX - 10, tituloY + 25);
-
-    // Texto del título
-    doc.setFontSize(9.5);
-    doc.setTextColor(0, 0, 0);
-    doc.setFont('helvetica', 'bold');
-    doc.text('REGISTRO DE ASISTENCIA Y PARTICIPACIÓN', tituloX + (tituloW / 2) + 20 ,  tituloY + (tituloAlto / 2) -10 , { align: 'center' });
-
-    y += tituloH;
+y += tituloH;
 
     // ── Dimensiones de columnas ────────────────────────────────
     const etqW  = 35;                       // columna etiqueta
