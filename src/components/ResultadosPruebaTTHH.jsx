@@ -96,8 +96,9 @@ export default function ResultadosPruebaTTHH() {
 
   // ── Personas excluidas del certificado 2025 ────────────────────
   const personasExcluidas2025 = [
-    { nombre: 'Jiménez Jiménez Danny Jefferson', cedula: '1726055450' },
-    { nombre: 'Escobar Quinga Cesar Anibal', cedula: '1711757292' }
+    { nombre: 'Bayas Vela Isaac Jonathan', cedula: '2000117461' },
+    { nombre: 'Bayas Vela Renato Andrés', cedula: '2000117412' },
+    { nombre: 'Vela Pacas Angélica Rosario', cedula: '1802579480' }
   ];
 
   const estaExcluido2025 = (persona) => {
@@ -830,7 +831,7 @@ export default function ResultadosPruebaTTHH() {
 
       docFinal.setFontSize(15);
       docFinal.setTextColor("#000000");
-      docFinal.text("Fecha: ABRIL 2025", W / 2 + 105, 155, { align: "center" });
+      docFinal.text("Fecha: JUNIO 2025", W / 2 + 105, 155, { align: "center" });
       docFinal.text("Duración: 40 horas", W / 2 - 35, 155, { align: "center" });
 
       docFinal.setDrawColor(line);
@@ -839,11 +840,11 @@ export default function ResultadosPruebaTTHH() {
 
       docFinal.addImage(firmaBase64, "PNG", W / 2 + 10, H - 58, 65, 32);
       docFinal.setFont("times", "italic");
-      docFinal.text("María de Lourdes Sánchez Campos", W / 2 + 40, H - 15, { align: "center" });
-      docFinal.text("GERENTE ADMINISTRATIVA", W / 2 + 40, H - 7, { align: "center" });
+      docFinal.text("Eulalia Zabina Vela Pacas", W / 2 + 40, H - 15, { align: "center" });
+      docFinal.text("ADMINISTRADORA", W / 2 + 40, H - 7, { align: "center" });
     }
 
-    docFinal.save(`Certificados_Todos_Octubre2025_${new Date().toISOString().split("T")[0]}.pdf`);
+    docFinal.save(`Certificados_Todos_JUNIO2025_${new Date().toISOString().split("T")[0]}.pdf`);
   };
 
   // ── Render ────────────────────────────────────────────────────
