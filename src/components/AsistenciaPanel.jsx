@@ -401,14 +401,16 @@ y += tituloH;
 
     // Obtener el proceso del usuario actual para mostrar en el cuadro del medio
     //const nombreProceso = adminUser.proceso_name || 'PROCESO';
-    const nombreProceso = 'Gerencia';
+    const nombreProceso = 'Administración';
 
     dibujarCuadro(x2, yCuadros, ancho2, cuadroAlto, nombreProceso, 'PROCESO RESPONSABLE');
 
-    dibujarCuadro(x3 , yCuadros, ancho3, cuadroAlto, '', 'GERENTE ADMINISTRATIVA');
+    dibujarCuadro(x3 , yCuadros, ancho3, cuadroAlto, '', 'ADMINISTRADORA');
+    {/*
     if (firmaDataUrl) {
       doc.addImage(firmaDataUrl, 'PNG', x3 + ((ancho3 - 35) / 2), yCuadros - 2, 35, 15);
     }
+      */}
 
     y = finalY + cuadroAlto + 8;
     
