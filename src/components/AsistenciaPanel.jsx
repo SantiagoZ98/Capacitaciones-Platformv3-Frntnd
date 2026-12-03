@@ -237,16 +237,24 @@ export default function AsistenciaPanel({ asistenciaUrl = '/api/inscripciones/as
     let y = mL;
 
     // ── Fila 0: título ─────────────────────────────────────────
-    const tituloH = 25;
+    const tituloH = 18;   // altura equilibrada: ni muy alta ni muy baja
 
-// Solo el título, centrado en el ancho disponible
+// Marco del título (fondo + borde)
+doc.setFillColor(...FONDO_PRINCIPAL);
+doc.rect(mL, y, useW, tituloH, 'F');
+
+doc.setDrawColor(...BORDE);
+doc.setLineWidth(0.3);
+doc.rect(mL, y, useW, tituloH, 'S');
+
+// Texto centrado dentro del marco
 doc.setFontSize(10);
 doc.setTextColor(0, 0, 0);
 doc.setFont('helvetica', 'bold');
 doc.text(
   'REGISTRO DE ASISTENCIA Y PARTICIPACIÓN',
-  mL + useW / 2,          // centrado horizontal real
-  y + tituloH / 2,        // centrado vertical dentro de la franja
+  mL + useW / 2,
+  y + tituloH / 2,
   { align: 'center', baseline: 'middle' }
 );
 
