@@ -798,7 +798,7 @@ export default function ResultadosPruebaTTHH() {
       docFinal.setFillColor(dorado);
       docFinal.circle(W * 0.08, H * 0.10, W * 0.07, "F");
 
-      docFinal.addImage(logoBase64, "PNG", W - 85, 5, 75, 25);
+      {/* docFinal.addImage(logoBase64, "PNG", W - 85, 5, 75, 25); */}
       docFinal.setFont("garamond", "bold");
       docFinal.setFontSize(70);
       docFinal.setTextColor("#d4af37");
@@ -838,7 +838,7 @@ export default function ResultadosPruebaTTHH() {
       docFinal.setLineWidth(0.8);
       docFinal.line(W / 2, H - 25, W / 2 + 85, H - 25);
 
-      docFinal.addImage(firmaBase64, "PNG", W / 2 + 10, H - 58, 65, 32);
+      {/* docFinal.addImage(firmaBase64, "PNG", W / 2 + 10, H - 58, 65, 32);*/}
       docFinal.setFont("times", "italic");
       docFinal.text("Eulalia Zabina Vela Pacas", W / 2 + 40, H - 15, { align: "center" });
       docFinal.text("ADMINISTRADORA", W / 2 + 40, H - 7, { align: "center" });
