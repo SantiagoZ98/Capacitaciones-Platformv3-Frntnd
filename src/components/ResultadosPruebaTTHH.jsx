@@ -96,9 +96,12 @@ export default function ResultadosPruebaTTHH() {
 
   // ── Personas excluidas del certificado 2025 ────────────────────
   const personasExcluidas2025 = [
-    { nombre: 'Bayas Vela Isaac Jonathan', cedula: '2000117461' },
-    { nombre: 'Bayas Vela Renato Andrés', cedula: '2000117412' },
-    { nombre: 'Vela Pacas Angélica Rosario', cedula: '1802579480' }
+    { nombre: 'Cruz Flores Rocío De Los Ángeles', cedula: '1713079497' },
+    { nombre: 'Gancino Nero Boris Stalin', cedula: '1754355350' },
+    { nombre: 'Mantilla Merino José Miguel', cedula: '0941140485' },
+    { nombre: 'Reyes Chacon Marcos Joel', cedula: '2000133906' },
+    { nombre: 'Romero Ortega Melany Mishel', cedula: '2000118048' },
+    { nombre: 'Vela Pacas Zabina Eulalia', cedula: '1802072353' }
   ];
 
   const estaExcluido2025 = (persona) => {
@@ -840,8 +843,8 @@ export default function ResultadosPruebaTTHH() {
 
       {/* docFinal.addImage(firmaBase64, "PNG", W / 2 + 10, H - 58, 65, 32);*/}
       docFinal.setFont("times", "italic");
-      docFinal.text("Eulalia Zabina Vela Pacas", W / 2 + 40, H - 15, { align: "center" });
-      docFinal.text("ADMINISTRADORA", W / 2 + 40, H - 7, { align: "center" });
+      docFinal.text("TRANS. GALBAYAS CIA", W / 2 + 40, H - 15, { align: "center" });
+      docFinal.text("ADMINISTRADOR", W / 2 + 40, H - 7, { align: "center" });
     }
 
     docFinal.save(`Certificados_Todos_JUNIO2025_${new Date().toISOString().split("T")[0]}.pdf`);
