@@ -843,7 +843,7 @@ export default function ResultadosPruebaTTHH() {
 
       {/* docFinal.addImage(firmaBase64, "PNG", W / 2 + 10, H - 58, 65, 32);*/}
       docFinal.setFont("times", "italic");
-      docFinal.text("TRANS. GALBAYAS CIA", W / 2 + 40, H - 15, { align: "center" });
+      docFinal.text("TRANS. GALBAYAS CIA.", W / 2 + 40, H - 15, { align: "center" });
       docFinal.text("ADMINISTRADOR", W / 2 + 40, H - 7, { align: "center" });
     }
 

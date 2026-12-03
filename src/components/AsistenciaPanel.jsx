@@ -124,8 +124,12 @@ export default function AsistenciaPanel({ asistenciaUrl = '/api/inscripciones/as
 
   // ── Personas excluidas del PDF 2025 ───────────────────────────
   const personasExcluidas2025 = [
-    { nombre: 'Jiménez Jiménez Danny Jefferson', cedula: '1726055450' },
-    { nombre: 'Escobar Quinga Cesar Anibal', cedula: '1711757292'}
+    { nombre: 'Cruz Flores Rocío De Los Ángeles', cedula: '1713079497' },
+    { nombre: 'Gancino Nero Boris Stalin', cedula: '1754355350' },
+    { nombre: 'Mantilla Merino José Miguel', cedula: '0941140485' },
+    { nombre: 'Reyes Chacon Marcos Joel', cedula: '2000133906' },
+    { nombre: 'Romero Ortega Melany Mishel', cedula: '2000118048' },
+    { nombre: 'Vela Pacas Zabina Eulalia', cedula: '1802072353' }
   ];
 
   const estaExcluido2025 = (registro) => {
@@ -194,7 +198,7 @@ export default function AsistenciaPanel({ asistenciaUrl = '/api/inscripciones/as
 
     // Nombre del admin desde localStorage
     const adminUser   = JSON.parse(localStorage.getItem('admin_proceso_user') || '{}');
-    const responsable = 'María de Lourdes Sánchez Campos';
+    const responsable = 'TRANS. GALBAYAS CIA.';
 
     
 
